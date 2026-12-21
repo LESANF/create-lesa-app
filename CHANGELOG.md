@@ -8,6 +8,14 @@
 
 ## [Unreleased]
 
+## [0.0.17] — 2026-12-21
+
+### Changed
+
+- ink 7 → 8 · typescript 6 → 7. ink 8 이 `useStdout()` 스트림 타입에서 TTY 전용 속성을 빼서, 인트로 애니메이션 여부를 정하는
+  터미널 높이를 `process.stdout.rows` 로 읽는다
+- `engines.node` 를 `>=22` 로. ink 는 7 부터 Node 22 를 요구하는데 `>=20` 으로 남아 있었다
+
 ## [0.0.16] — 2026-12-21
 
 ### Changed

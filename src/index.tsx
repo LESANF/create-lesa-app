@@ -7,7 +7,7 @@
  * (레포가 private 이라 tarball 이 아니라 로컬 복사다 — `docs/cli.md`).
  */
 
-import { Box, render, Text, useApp, useStdout } from 'ink';
+import { Box, render, Text, useApp } from 'ink';
 import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import process from 'node:process';
@@ -87,7 +87,6 @@ const ANIMATE_MIN_ROWS = 46;
 
 function App({ targetDir, templateDir }: { targetDir: string; templateDir: string }) {
   const { exit } = useApp();
-  const { stdout } = useStdout();
   const [stage, setStage] = useState<Stage>({ kind: 'input' });
   const [error, setError] = useState<string | null>(null);
 
@@ -129,7 +128,7 @@ function App({ targetDir, templateDir }: { targetDir: string; templateDir: strin
     <Box flexDirection="column">
       {/* 출력이 터미널 높이를 넘으면 ink 가 제자리 갱신을 못 해 매 프레임이 쌓인다.
           완료·실패 화면은 가장 길므로 그때도 멈춘다. */}
-      <Intro loop={!settled && (stdout?.rows ?? 0) >= ANIMATE_MIN_ROWS} />
+      <Intro loop={!settled && (process.stdout.rows ?? 0) >= ANIMATE_MIN_ROWS} />
       {error ? (
         <Frame footer="Failed — nothing was left behind">
           <Section color={colors.error} marker="■" title="Failed to create the project">

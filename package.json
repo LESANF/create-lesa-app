@@ -1,6 +1,6 @@
 {
   "name": "create-lesa-app",
-  "version": "0.0.16",
+  "version": "0.0.17",
   "description": "Create a new project from the lesa Expo SDK 57 template",
   "scripts": {
     "start": "tsx src/index.tsx",
@@ -12,14 +12,14 @@
   "license": "MIT",
   "packageManager": "pnpm@10.29.3",
   "dependencies": {
-    "ink": "^7.1.1",
+    "ink": "^8.0.0",
     "react": "^19.3.1",
     "tsx": "^4.23.16"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
-    "typescript": "^6.0.3"
+    "typescript": "^7.1.2"
   },
   "type": "module",
   "bin": {
@@ -41,6 +41,6 @@
   },
   "homepage": "https://github.com/LESANF/create-lesa-app#readme",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }
