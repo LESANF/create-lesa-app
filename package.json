@@ -41,6 +41,6 @@
   },
   "homepage": "https://github.com/LESANF/create-lesa-app#readme",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   }
 }
