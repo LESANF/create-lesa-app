@@ -8,6 +8,14 @@
 
 ## [Unreleased]
 
+## [0.0.16] — 2026-12-21
+
+### Changed
+
+- `TEMPLATE_REF` → `v0.0.15`. 템플릿이 Expo SDK 58.1.4(RN 0.88.2) · hot-updater 1.2.9 · i18next 27 · tailwind-variants 4 로 올라갔고, 앱 아이콘 전환이 들어왔다.
+  `<Text>` 에 색을 주면 타이포가 사라지던 문제를 고쳐 **생성된 앱의 글자 크기가 달라진다**. 모든 화면 루트가 `InsetView` 다
+- 의존성 범위 내 갱신 — ink 7.1.1 · react 19.3.1 · tsx 4.23.16 · @types/node 26.6.12 · @types/react 19.3.4. ink 8 · typescript 7 은 올리지 않았다
+
 ## [0.0.15] — 2026-11-09
 
 ### Changed
